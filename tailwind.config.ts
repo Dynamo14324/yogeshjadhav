@@ -1,0 +1,2 @@
+import type { Config } from 'tailwindcss';
+export default { content: ['./src/**/*.{ts,tsx}'], theme: { extend: { fontFamily: { sans: ['var(--font-inter)', 'Inter', 'system-ui'], mono: ['var(--font-jetbrains)', 'monospace'] }, colors: { obsidian: '#05070a', graphite: '#0b1117', ivory: '#f3efe3', steel: '#8ea7b8', signal: '#8ee6d1', amber: '#e7b869' }, boxShadow: { glow: '0 0 60px rgba(142,230,209,.14)' } } }, plugins: [] } satisfies Config;
